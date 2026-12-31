@@ -10,6 +10,7 @@
   <a href="https://triton-lang.org/"><img src="https://img.shields.io/badge/Triton-3.0%2B-7B68EE.svg" alt="Triton"></a>
   <a href="https://developer.nvidia.com/cuda-gpus"><img src="https://img.shields.io/badge/GPU-NVIDIA%20CC%20%E2%89%A5%206.0-76B900.svg?logo=nvidia&logoColor=white" alt="GPU"></a>
   <a href="https://arxiv.org/abs/2609.30059"><img src="https://img.shields.io/badge/arXiv-2609.30059-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://huggingface.co/KernelOPT/kernels"><img src="https://img.shields.io/badge/Hugging_Face-26_kernels-FFD21E.svg?logo=huggingface" alt="26 kernels on Hugging Face"></a>
 
 </p>
 
